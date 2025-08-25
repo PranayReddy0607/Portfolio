@@ -21,13 +21,13 @@ const About = () => {
                     <div className="about-skill"><p>HTML & CSS</p><hr style={{width:"90%"}}/></div>
                     <div className="about-skill"><p>JavaScript</p><hr style={{width:"70%"}}/></div>
                     <div className="about-skill"><p>React JS</p><hr style={{width:"60%"}}/></div>
-                    <div className="about-skill"><p>Python</p><hr style={{width:"50%"}}/></div>
+                    <div className="about-skill"><p>Core Java</p><hr style={{width:"50%"}}/></div>
                 </div>
             </div>
         </div>
       <div className="about-achivements">
         <div className="about-achivement">
-            <h1>0.6</h1>
+            <h1>0.8</h1>
             <p>YEARS OF EXPERIENCE</p>
         </div>
         <hr/>

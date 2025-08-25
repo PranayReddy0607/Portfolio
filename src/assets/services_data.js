@@ -24,6 +24,11 @@ const Services_Data = [
         s_name:"Final Project",
         s_desc:"<strong>Antenna Design at 2.5 ghz.</strong> <br> It is to design and investigate the antenna which works with the freq 2.5ghz..."
     },
+    {
+        s_no:"06",
+        s_name:"Aqualife Website",
+        s_desc:"It is a website for a store that sells products related to aquatic animals, including fishes and turtles as pets, and its food and suppliments..."
+    },
 ]
  
 export default Services_Data;
