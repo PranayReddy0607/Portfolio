@@ -27,7 +27,7 @@ const Services_Data = [
     {
         s_no:"06",
         s_name:"Aqualife Website",
-        s_desc:"It is a website for a store that sells products related to aquatic animals, including fishes and turtles as pets, and its food and suppliments..."
+        s_desc:"It is a website for a stnpm run buildore that sells products related to aquatic animals, including fishes and turtles as pets, and its food and suppliments..."
     },
 ]
  
