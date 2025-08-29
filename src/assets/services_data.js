@@ -25,9 +25,9 @@ const Services_Data = [
         s_desc:"<strong>Antenna Design at 2.5 ghz.</strong> <br> It is to design and investigate the antenna which works with the freq 2.5ghz..."
     },
     {
-        s_no:"06",
-        s_name:"Aqualife Website",
-        s_desc:"It is a website for a stnpm run buildore that sells products related to aquatic animals, including fishes and turtles as pets, and its food and suppliments..."
+        s_no: "06",
+        s_name: "Aqualife Website",
+        s_desc: "A website dedicated to water animal pets such as fish and turtles. It features pet profiles, food options, and a variety of aquarium equipment.",
     },
 ]
  

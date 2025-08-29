@@ -9,7 +9,7 @@ const Footer = () => {
     <div className='footer'>
       <div className="footer-top">
         <div className="footer-top-left">
-          <p>I am a developer with the experience of 6 months, and have the certification of python fullstack developer from ISM Univ and Infosys Springbord.</p>
+          <p>I am a developer with the experience of 6 months, and have the certification of Java developer from ISM Univ and Infosys Springbord.</p>
         </div>
         <div className="footer-top-right">
           <div className="footer-email-input">
