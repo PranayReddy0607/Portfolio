@@ -10,17 +10,32 @@ function Projects() {
         <h1>My Projects</h1>
       </div>
       <div className="projects-container">
-        {Services_Data.map((service, index) => (
-          <div key={index} className='projects-format'>
-            <h3>{service.s_no}</h3>
-            <h2>{service.s_name}</h2>
-            <p dangerouslySetInnerHTML={{ __html: service.s_desc }}></p>
-            <div className="projects-readmore">
-              <p>Read More</p>
-              <img src={arrow_icon} alt="Arrow Icon" />
+        {Services_Data.map((service, index) => {
+          const content = (
+            <div className='projects-format'>
+              <h3>{service.s_no}</h3>
+              <h2>{service.s_name}</h2>
+              <p dangerouslySetInnerHTML={{ __html: service.s_desc }}></p>
+              <div className="projects-readmore">
+                <p>Read More</p>
+                <img src={arrow_icon} alt="Arrow Icon" />
+              </div>
             </div>
-          </div>
-        ))}
+          );
+          return service.s_link ? (
+            <a
+              key={index}
+              href={service.s_link}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: 'none', color: 'inherit' }}
+            >
+              {content}
+            </a>
+          ) : (
+            <div key={index}>{content}</div>
+          );
+        })}
       </div>
     </div>
   );
